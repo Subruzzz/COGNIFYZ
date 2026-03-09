@@ -1,0 +1,10 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/scanFragment">
+
+    <fragment android:id="@+id/scanFragment" android:name="com.ravenguard.ui.scan.ScanFragment" android:label="Scan"/>
+    <fragment android:id="@+id/homeFragment" android:name="com.ravenguard.ui.home.HomeFragment" android:label="Home"/>
+    <fragment android:id="@+id/settingsFragment" android:name="com.ravenguard.ui.settings.SettingsFragment" android:label="Settings"/>
+    <fragment android:id="@+id/emergencyFragment" android:name="com.ravenguard.ui.emergency.EmergencyFragment" android:label="Emergency"/>
+</navigation>
