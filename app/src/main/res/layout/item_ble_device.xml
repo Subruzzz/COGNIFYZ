@@ -1,0 +1,18 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:backgroundTint="#1AFFFFFF"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView android:id="@+id/deviceName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@android:color/white" />
+        <TextView android:id="@+id/deviceMac" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@android:color/white" />
+        <TextView android:id="@+id/deviceRssi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@android:color/white" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

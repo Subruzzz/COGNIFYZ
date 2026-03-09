@@ -1,0 +1,87 @@
+RavenGuard/
+├── .gitignore
+├── build.gradle.kts
+├── gradle.properties
+├── settings.gradle.kts
+└── app/
+    ├── build.gradle.kts
+    ├── proguard-rules.pro
+    └── src/
+        └── main/
+            ├── AndroidManifest.xml
+            ├── java/
+            │   └── com/
+            │       └── ravenguard/
+            │           ├── MainActivity.kt
+            │           ├── RavenGuardApp.kt
+            │           ├── ble/
+            │           │   └── BleManager.kt
+            │           ├── data/
+            │           │   └── local/
+            │           │       ├── AppDatabase.kt
+            │           │       ├── ContactDao.kt
+            │           │       ├── ContactEntity.kt
+            │           │       └── ContactRepository.kt
+            │           ├── receiver/
+            │           │   └── BootReceiver.kt
+            │           ├── service/
+            │           │   └── BleForegroundService.kt
+            │           ├── ui/
+            │           │   ├── emergency/
+            │           │   │   └── EmergencyFragment.kt
+            │           │   ├── home/
+            │           │   │   ├── HomeFragment.kt
+            │           │   │   └── HomeViewModel.kt
+            │           │   ├── scan/
+            │           │   │   ├── ScanAdapter.kt
+            │           │   │   ├── ScanFragment.kt
+            │           │   │   └── ScanViewModel.kt
+            │           │   └── settings/
+            │           │       ├── ContactAdapter.kt
+            │           │       ├── SettingsFragment.kt
+            │           │       └── SettingsViewModel.kt
+            │           └── util/
+            │               ├── BatteryOptimizationHelper.kt
+            │               ├── LocationHelper.kt
+            │               ├── PermissionHelper.kt
+            │               └── SmsHelper.kt
+            └── res/
+                ├── anim/
+                │   ├── pulse.xml
+                │   ├── slide_in_right.xml
+                │   └── slide_out_left.xml
+                ├── drawable/
+                │   ├── bg_gradient.xml
+                │   ├── glass_card_bg.xml
+                │   ├── ic_stat_shield.xml
+                │   ├── status_dot_green.xml
+                │   └── status_dot_red.xml
+                ├── layout/
+                │   ├── activity_main.xml
+                │   ├── dialog_contact.xml
+                │   ├── fragment_emergency.xml
+                │   ├── fragment_home.xml
+                │   ├── fragment_scan.xml
+                │   ├── fragment_settings.xml
+                │   ├── item_ble_device.xml
+                │   └── item_contact.xml
+                ├── menu/
+                │   └── bottom_menu.xml
+                ├── mipmap-anydpi-v26/
+                │   ├── ic_launcher.xml
+                │   └── ic_launcher_round.xml
+                ├── navigation/
+                │   └── nav_graph.xml
+                ├── raw/
+                │   ├── alert_siren.mp3
+                │   ├── alert_warning.mp3
+                │   └── sos_animation.json
+                ├── values/
+                │   ├── colors.xml
+                │   ├── strings.xml
+                │   └── themes.xml
+                ├── values-night/
+                │   └── themes.xml
+                └── xml/
+                    ├── backup_rules.xml
+                    └── data_extraction_rules.xml
